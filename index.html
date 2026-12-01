@@ -3,590 +3,446 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Priya Malviya — Web Developer · WordPress & Shopify</title>
+<title>Priya Malviya — Web Developer</title>
 <meta name="description" content="Priya Malviya — Web developer from Indore, India. WordPress, custom plugins, WooCommerce, Shopify/Liquid and Figma-to-web builds for clients across Europe, Australia and India.">
 <meta property="og:title" content="Priya Malviya — Web Developer">
 <meta property="og:description" content="WordPress · Shopify · Custom Plugins · UI Design">
-<meta name="theme-color" content="#FFF8F5">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%232A1A3A'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23F6B8CF' font-family='Georgia' font-style='italic'>p</text></svg>">
+<meta name="theme-color" content="#F4EEE6">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='50' fill='%236B4F3F'/><text x='50' y='66' font-size='46' text-anchor='middle' fill='%23F4EEE6' font-family='Georgia' font-style='italic'>p</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..500&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#FFF8F5; --ink:#2A1A3A; --ink-2:#5E4E6E; --muted:#9A8BA8;
-  --lav:#C9B6F2; --pink:#F6B8CF; --peach:#FFCBA8; --sage:#BFE3CF; --sky:#BFD7F5; --butter:#FFE9A8;
-  --accent:#D46A9F; --grad:linear-gradient(100deg,#9C7FE0 0%,#E37BAE 50%,#F5A27A 100%);
-  --line:rgba(42,26,58,.12); --glass:rgba(255,255,255,.55);
-  --serif:'Fraunces',Georgia,serif; --sans:'Manrope',system-ui,sans-serif; --mono:'JetBrains Mono',ui-monospace,monospace;
-  --pad:clamp(20px,5vw,72px);
+  --cream:#F4EEE6; --paper:#FBF8F3; --beige:#EADFD1; --mocha:#6B4F3F; --ink:#3A2E2A; --soft:#7D6C63; --line:rgba(58,46,42,.13);
+  --rose:#DDB1A9; --rose-l:#F2DCD6; --sage:#AEBEA3; --sage-l:#DFE6D7; --butter:#EFD9A6; --butter-l:#F7EBCD; --lilac:#C9BCD9; --lilac-l:#E8E1EF;
+  --serif:'DM Serif Display',Georgia,serif; --sans:'Plus Jakarta Sans',system-ui,sans-serif; --hand:'Caveat',cursive;
+  --r:28px; --pad:clamp(16px,4vw,48px);
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;overflow-x:clip}
-body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
-.blobs{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none}
-.blobs i{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;animation:float 22s ease-in-out infinite alternate}
-.blobs i:nth-child(1){width:520px;height:520px;background:var(--lav);top:-140px;left:-120px}
-.blobs i:nth-child(2){width:460px;height:460px;background:var(--pink);top:30%;right:-160px;animation-delay:-6s}
-.blobs i:nth-child(3){width:420px;height:420px;background:var(--peach);bottom:-160px;left:20%;animation-delay:-12s}
-.blobs i:nth-child(4){width:300px;height:300px;background:var(--sage);top:45%;left:-80px;animation-delay:-3s;opacity:.45}
-@keyframes float{to{transform:translate(60px,40px) scale(1.12)}}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.22;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .35 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body{background:var(--cream);color:var(--ink);font-family:var(--sans);font-size:16.5px;line-height:1.6;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:200;opacity:.28;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .3 0 0 0 0 .2 0 0 0 0 .15 0 0 0 .3 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 a{color:inherit;text-decoration:none}
-::selection{background:var(--pink);color:var(--ink)}
-em{font-family:var(--serif);font-style:italic;font-weight:400;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.06em}
-.mono{font-family:var(--mono);font-size:12px;letter-spacing:.05em;text-transform:uppercase}
-.wrap{padding:0 var(--pad);max-width:1440px;margin:0 auto}
+::selection{background:var(--rose);color:var(--ink)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+.serif{font-family:var(--serif);font-weight:400}
+.hand{font-family:var(--hand);font-weight:600}
+i.it{font-family:var(--serif);font-style:italic;color:var(--mocha)}
 
-/* ---------- NAV ---------- */
-nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);width:min(1200px,calc(100% - 28px));z-index:50;display:flex;justify-content:space-between;align-items:center;padding:10px 12px 10px 24px;border-radius:999px;background:rgba(255,255,255,.45);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.7);box-shadow:0 10px 30px -18px rgba(42,26,58,.35);transition:background .3s}
-nav.scrolled{background:rgba(255,255,255,.75)}
-.logo{font-family:var(--serif);font-size:26px;font-style:italic;display:flex;align-items:center;gap:8px}
-.logo b{width:9px;height:9px;border-radius:50%;background:var(--grad);display:inline-block}
-.nav-links{display:flex;gap:26px;align-items:center}
-.nav-links a{position:relative;font-weight:500}
-.nav-links a:not(.btn)::after{content:"";position:absolute;left:0;bottom:-3px;height:2px;width:0;background:var(--grad);border-radius:2px;transition:width .3s}
-.nav-links a:hover::after{width:100%}
-.clock{color:var(--muted)}
-.btn{display:inline-flex;align-items:center;gap:10px;padding:12px 22px;border-radius:999px;border:1px solid var(--ink);font-weight:600;transition:all .3s;cursor:pointer;background:rgba(255,255,255,.4);font-family:inherit;font-size:15px;color:inherit}
-.btn:hover{background:var(--ink);color:#fff}
-.btn.solid{background:var(--ink);color:#fff;border-color:var(--ink)}
-.btn.solid:hover{background:var(--grad);border-color:transparent;box-shadow:0 12px 30px -10px rgba(227,123,174,.7)}
-.btn .arr{transition:transform .25s}
-.btn:hover .arr{transform:translate(3px,-3px)}
+/* header */
+header.top{position:sticky;top:0;z-index:60;padding:14px 0}
+.bar{display:flex;justify-content:space-between;align-items:center;background:rgba(251,248,243,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 22px}
+.logo{font-family:var(--serif);font-size:24px}
+.logo span{color:var(--rose)}
+.links{display:flex;gap:4px;align-items:center}
+.links a{padding:9px 16px;border-radius:999px;font-size:14.5px;font-weight:500;transition:background .25s}
+.links a:hover{background:var(--beige)}
+.links a.cta{background:var(--ink);color:var(--cream)}
+.links a.cta:hover{background:var(--mocha)}
 
-/* ---------- HERO ---------- */
-.hero{min-height:100vh;padding-top:130px;padding-bottom:40px;display:grid;grid-template-columns:1.25fr .9fr;gap:40px;align-items:center;position:relative}
-.hello{display:inline-flex;gap:12px;align-items:center;margin-bottom:28px;color:var(--ink-2);background:var(--glass);border:1px solid rgba(255,255,255,.8);padding:8px 16px;border-radius:999px;backdrop-filter:blur(10px)}
-.pulse{width:9px;height:9px;border-radius:50%;background:#7CCB9E;box-shadow:0 0 0 0 rgba(124,203,158,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(124,203,158,0)}100%{box-shadow:0 0 0 0 rgba(124,203,158,0)}}
-h1{font-size:clamp(64px,11vw,176px);line-height:.9;letter-spacing:-.045em;font-weight:700}
-h1 .line{display:block;overflow:hidden;padding-bottom:.06em}
-h1 .line span{display:inline-block;transform:translateY(105%);animation:rise 1s cubic-bezier(.2,.8,.2,1) forwards}
-h1 .line:nth-child(2) span{animation-delay:.12s}
-h1 em{font-weight:300;letter-spacing:-.03em}
-@keyframes rise{to{transform:translateY(0)}}
-.hero-sub{margin-top:30px;max-width:540px;font-size:clamp(18px,1.6vw,21px);color:var(--ink-2);opacity:0;animation:fade .9s .6s forwards}
-.hero-sub strong{color:var(--ink);font-weight:600}
-.hero-cta{margin-top:34px;display:flex;gap:12px;flex-wrap:wrap;opacity:0;animation:fade .9s .8s forwards}
-@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-.tags{margin-top:40px;display:flex;gap:8px;flex-wrap:wrap;opacity:0;animation:fade .9s 1s forwards}
-.tag{padding:7px 14px;border-radius:999px;font-family:var(--mono);font-size:12px;color:var(--ink)}
-.tag:nth-child(5n+1){background:#EDE4FC}.tag:nth-child(5n+2){background:#FCE3EC}.tag:nth-child(5n+3){background:#FFE8D8}.tag:nth-child(5n+4){background:#E2F3E9}.tag:nth-child(5n+5){background:#E2ECFA}
+/* bento hero */
+.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:minmax(120px,auto);gap:14px;margin-top:18px}
+.tile{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px;position:relative;overflow:hidden;opacity:0;transform:translateY(18px);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.t-name{grid-column:span 8;grid-row:span 3;padding:clamp(26px,4vw,48px);display:flex;flex-direction:column;justify-content:space-between;background:var(--paper)}
+.t-name .hi{font-family:var(--hand);font-size:30px;color:var(--mocha);transform:rotate(-3deg);display:inline-block}
+.t-name h1{font-family:var(--serif);font-weight:400;font-size:clamp(58px,9vw,128px);line-height:.92;letter-spacing:-.02em;margin:10px 0 18px}
+.t-name h1 em{color:var(--mocha)}
+.t-name p{max-width:560px;color:var(--soft);font-size:clamp(16px,1.4vw,18.5px)}
+.t-name p b{color:var(--ink);font-weight:600}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--ink);transition:all .25s;cursor:pointer;background:none;color:inherit;font-family:inherit}
+.btn.dark{background:var(--ink);color:var(--cream)}
+.btn.dark:hover{background:var(--mocha);border-color:var(--mocha)}
+.btn:hover{transform:translateY(-2px)}
+.doodle{position:absolute;right:28px;top:26px;width:86px;opacity:.9}
 
-/* editor card */
-.stage{position:relative;opacity:0;animation:fade 1s .5s forwards}
-.editor{background:linear-gradient(160deg,#2E1F45,#241735);color:#EFE6F7;border-radius:24px;box-shadow:0 50px 90px -35px rgba(76,40,110,.6),0 0 0 1px rgba(255,255,255,.06) inset;overflow:hidden;transform:rotate(1.5deg);transition:transform .5s}
-.editor:hover{transform:rotate(0)}
-.ed-top{display:flex;align-items:center;gap:8px;padding:14px 16px;border-bottom:1px solid rgba(255,255,255,.08)}
-.ed-top i{width:11px;height:11px;border-radius:50%;background:#F6B8CF}.ed-top i:nth-child(2){background:#FFE9A8}.ed-top i:nth-child(3){background:#BFE3CF}
-.ed-top span{margin-left:10px;font-family:var(--mono);font-size:12px;color:#A893C0}
-.ed-body{padding:22px 22px 26px;font-family:var(--mono);font-size:13.5px;line-height:1.85;min-height:370px;white-space:pre-wrap}
-.ln{color:#6A5A80;display:inline-block;width:26px;user-select:none}
-.k{color:#F6A8C8}.s{color:#C4EBD5}.p{color:#C9B6F2}.c{color:#8D7BA5;font-style:italic}
-.caret{display:inline-block;width:8px;height:16px;background:#F6B8CF;vertical-align:-3px;animation:blink 1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
-.badge{position:absolute;width:132px;height:132px;left:-56px;bottom:-46px;z-index:3}
-.badge svg{width:100%;height:100%;animation:spin 18s linear infinite;filter:drop-shadow(0 14px 24px rgba(156,127,224,.45))}
-.badge .core{position:absolute;inset:0;display:grid;place-items:center;font-size:30px}
+.t-photo{grid-column:span 4;grid-row:span 3;background:var(--rose-l);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:30px}
+.arch{width:min(240px,80%);aspect-ratio:3/4;border-radius:999px 999px 24px 24px;background:linear-gradient(180deg,var(--rose),#C8968D);display:grid;place-items:center;position:relative;box-shadow:0 30px 50px -30px rgba(107,79,63,.6)}
+.arch b{font-family:var(--serif);font-weight:400;font-size:84px;color:var(--paper);font-style:italic}
+.arch .flower{position:absolute;width:62px;bottom:-18px;right:-22px;animation:spin 16s linear infinite}
+.arch .flower.f2{width:38px;top:18px;left:-16px;bottom:auto;right:auto;animation-direction:reverse}
 @keyframes spin{to{transform:rotate(360deg)}}
-.sticker{position:absolute;top:-22px;right:-10px;background:var(--butter);color:var(--ink);padding:10px 16px;border-radius:14px;font-weight:700;font-size:14px;transform:rotate(6deg);box-shadow:0 12px 24px -12px rgba(42,26,58,.35);z-index:3}
-.scroll-hint{position:absolute;bottom:28px;left:var(--pad);display:flex;align-items:center;gap:10px;color:var(--muted)}
-.scroll-hint .bar{width:1px;height:38px;background:var(--line);position:relative;overflow:hidden}
-.scroll-hint .bar::after{content:"";position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--accent);animation:drop 1.8s infinite}
-@keyframes drop{to{top:100%}}
+.t-photo .cap{font-family:var(--hand);font-size:26px;color:var(--mocha);text-align:center}
 
-/* ---------- MARQUEE ---------- */
-.mq-wrap{overflow:hidden;padding:30px 0}
-.marquee{background:var(--grad);color:#fff;overflow:hidden;padding:22px 0;transform:rotate(-1.2deg);margin:0 -20px;box-shadow:0 20px 40px -25px rgba(156,127,224,.8)}
-.track{display:flex;gap:44px;width:max-content;animation:mq 38s linear infinite;font-size:clamp(26px,3.4vw,46px);font-weight:600;letter-spacing:-.02em;align-items:center}
-.track em{background:none;color:#2A1A3A;-webkit-background-clip:initial;background-clip:initial}
-.track .star{color:#fff;font-size:.7em;opacity:.85}
+.t-status{grid-column:span 3;background:var(--sage-l)}
+.t-time{grid-column:span 3;background:var(--butter-l)}
+.t-stat{grid-column:span 3;background:var(--paper)}
+.t-stat2{grid-column:span 3;background:var(--lilac-l)}
+.lbl{font-size:12.5px;font-weight:600;letter-spacing:.04em;color:var(--soft);display:flex;align-items:center;gap:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:#7FA36F;box-shadow:0 0 0 0 rgba(127,163,111,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(127,163,111,0)}100%{box-shadow:0 0 0 0 rgba(127,163,111,0)}}
+.big{font-family:var(--serif);font-size:clamp(40px,4.6vw,58px);line-height:1;margin-top:12px}
+.big{white-space:nowrap}
+.big small{font-family:var(--hand);font-size:.45em;color:var(--mocha);margin-left:6px}
+.t-status .big{white-space:normal}
+.t-status .big{font-size:clamp(26px,2.4vw,32px);line-height:1.15}
+.sub{color:var(--soft);font-size:14px;margin-top:6px}
+
+/* marquee */
+.ribbon{margin:56px 0 0;overflow:hidden;padding:18px 0;border-block:1px solid var(--line)}
+.track{display:flex;gap:38px;width:max-content;animation:mq 42s linear infinite;align-items:center;font-family:var(--serif);font-size:clamp(26px,3.4vw,42px)}
+.track em{color:var(--mocha)}
+.track .s{color:var(--rose);font-size:.6em}
 @keyframes mq{to{transform:translateX(-50%)}}
 
-/* ---------- SECTIONS ---------- */
-section.wrap{padding-top:clamp(100px,12vw,170px)}
-.sec-head{display:flex;justify-content:space-between;align-items:end;gap:30px;border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:56px;flex-wrap:wrap}
-.sec-head .idx{color:var(--accent)}
-h2{font-size:clamp(44px,6.4vw,96px);line-height:1;letter-spacing:-.04em;font-weight:700}
-h2 em{font-weight:300}
-.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+/* sections */
+section.wrap{padding-top:clamp(90px,11vw,140px)}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:44px}
+.head h2{font-family:var(--serif);font-weight:400;font-size:clamp(42px,6vw,80px);line-height:1;letter-spacing:-.01em}
+.head h2 em{color:var(--mocha)}
+.head .note{font-family:var(--hand);font-size:26px;color:var(--mocha);transform:rotate(-2deg);max-width:340px;line-height:1.15}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
 .reveal.in{opacity:1;transform:none}
 
 /* about */
-.about{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(30px,6vw,100px)}
-.about-lead{font-size:clamp(26px,2.8vw,40px);line-height:1.25;letter-spacing:-.02em;font-weight:500}
-.about-body p{color:var(--ink-2);margin-bottom:18px}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:70px}
-.stat{padding:30px;border-radius:26px;border:1px solid rgba(255,255,255,.8);backdrop-filter:blur(10px)}
-.stat:nth-child(1){background:linear-gradient(150deg,#EDE4FC,rgba(255,255,255,.5))}
-.stat:nth-child(2){background:linear-gradient(150deg,#FCE3EC,rgba(255,255,255,.5))}
-.stat:nth-child(3){background:linear-gradient(150deg,#FFE8D8,rgba(255,255,255,.5))}
-.stat .num{font-size:clamp(56px,7vw,104px);font-weight:700;letter-spacing:-.05em;line-height:1}
-.stat .num sup{font-size:.36em;color:var(--accent);vertical-align:top;margin-left:4px;font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
-.stat p{color:var(--ink-2);margin-top:10px}
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,70px);align-items:start}
+.letter{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:clamp(28px,4vw,44px);position:relative;
+  background-image:repeating-linear-gradient(transparent 0 33px,rgba(107,79,63,.09) 33px 34px);background-position:0 18px}
+.letter p{font-size:clamp(18px,1.6vw,21px);line-height:34px;color:var(--ink)}
+.letter p + p{margin-top:0}
+.letter .sign{font-family:var(--hand);font-size:34px;color:var(--mocha);margin-top:10px;display:block}
+.tape{position:absolute;width:110px;height:30px;background:rgba(239,217,166,.75);top:-14px;left:50%;transform:translateX(-50%) rotate(-3deg);box-shadow:0 2px 6px rgba(0,0,0,.05)}
+.facts{display:grid;gap:14px}
+.fact{display:flex;gap:16px;align-items:flex-start;background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:20px 22px}
+.fact .ic{width:44px;height:44px;flex:none;border-radius:14px;display:grid;place-items:center;font-size:20px}
+.fact h4{font-size:16px;font-weight:700;margin-bottom:2px}
+.fact p{color:var(--soft);font-size:14.5px}
 
-/* experience */
-.job{display:grid;grid-template-columns:300px 1fr;gap:50px}
-.job-meta{position:sticky;top:120px;align-self:start}
-.job-meta h3{font-size:34px;letter-spacing:-.03em;line-height:1.05}
-.job-meta .role{margin:14px 0 6px;font-weight:600}
-.chip-live{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:7px 14px;border-radius:999px;background:var(--ink);color:#fff}
-.chip-live .pulse{width:7px;height:7px}
-.cards{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.card{background:var(--glass);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);border-radius:26px;padding:30px;position:relative;overflow:hidden;transition:transform .4s,box-shadow .4s}
-.card:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(76,40,110,.35)}
-.card .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:22px;margin-bottom:22px}
-.card h4{font-size:23px;letter-spacing:-.02em;margin-bottom:14px}
-.card ul{list-style:none}
-.card li{color:var(--ink-2);padding:8px 0 8px 22px;position:relative;font-size:15.5px;border-top:1px dashed var(--line)}
-.card li::before{content:"✦";position:absolute;left:0;color:var(--accent);font-size:12px;top:11px}
+/* experience — sticky notes */
+.job-card{background:var(--ink);color:var(--cream);border-radius:var(--r);padding:clamp(26px,4vw,40px);display:grid;grid-template-columns:1fr 2fr;gap:30px;align-items:center;margin-bottom:22px}
+.job-card h3{font-family:var(--serif);font-weight:400;font-size:clamp(34px,4vw,52px);line-height:1}
+.job-card .meta{color:#CDBFB3;margin-top:8px}
+.job-card .pill{display:inline-block;margin-top:14px;background:var(--rose);color:var(--ink);padding:6px 14px;border-radius:999px;font-weight:700;font-size:13px}
+.job-card .quote{font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.2vw,27px);line-height:1.35;color:#EADFD1}
+.notes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.sticky{padding:26px 22px 24px;border-radius:6px 6px 22px 6px;box-shadow:0 18px 30px -22px rgba(58,46,42,.5);position:relative;transition:transform .35s}
+.sticky:nth-child(1){background:var(--butter-l);transform:rotate(-1.5deg)}
+.sticky:nth-child(2){background:var(--rose-l);transform:rotate(1.2deg)}
+.sticky:nth-child(3){background:var(--sage-l);transform:rotate(-.8deg)}
+.sticky:nth-child(4){background:var(--lilac-l);transform:rotate(1.6deg)}
+.sticky:hover{transform:rotate(0) translateY(-6px)}
+.sticky .pin{position:absolute;top:-8px;left:50%;width:16px;height:16px;border-radius:50%;background:var(--mocha);transform:translateX(-50%);box-shadow:0 3px 6px rgba(0,0,0,.2)}
+.sticky h4{font-family:var(--hand);font-size:30px;line-height:1;margin-bottom:12px;color:var(--mocha)}
+.sticky ul{list-style:none}
+.sticky li{font-size:14.5px;padding:6px 0;border-bottom:1px dashed rgba(58,46,42,.15)}
+.sticky li:last-child{border:none}
 
 /* skills */
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.sk{padding:30px;border-radius:26px;background:var(--glass);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);transition:transform .4s,box-shadow .4s;position:relative;overflow:hidden}
-.sk::before{content:"";position:absolute;width:160px;height:160px;border-radius:50%;right:-50px;top:-50px;filter:blur(30px);opacity:.7;transition:transform .5s}
-.sk:nth-child(1)::before{background:var(--lav)}.sk:nth-child(2)::before{background:var(--pink)}.sk:nth-child(3)::before{background:var(--sage)}
-.sk:nth-child(4)::before{background:var(--peach)}.sk:nth-child(5)::before{background:var(--sky)}.sk:nth-child(6)::before{background:var(--butter)}
-.sk:hover{transform:translateY(-6px);box-shadow:0 30px 60px -30px rgba(76,40,110,.35)}
-.sk:hover::before{transform:scale(1.8)}
-.sk > *{position:relative}
-.sk .mono{color:var(--accent);margin-bottom:14px;display:block}
-.sk h4{font-size:25px;letter-spacing:-.02em;margin-bottom:20px;font-weight:600}
-.pills{display:flex;flex-wrap:wrap;gap:8px}
-.pill{background:rgba(255,255,255,.75);border:1px solid rgba(42,26,58,.08);border-radius:999px;padding:6px 13px;font-size:14px;font-weight:500}
+.shelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sk{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:24px;transition:background .3s,transform .3s}
+.sk:hover{transform:translateY(-4px)}
+.sk:nth-child(1):hover{background:var(--rose-l)}.sk:nth-child(2):hover{background:var(--sage-l)}.sk:nth-child(3):hover{background:var(--butter-l)}
+.sk:nth-child(4):hover{background:var(--lilac-l)}.sk:nth-child(5):hover{background:var(--rose-l)}.sk:nth-child(6):hover{background:var(--sage-l)}
+.sk .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}
+.sk h4{font-family:var(--serif);font-weight:400;font-size:26px}
+.sk .num{font-family:var(--hand);font-size:24px;color:var(--rose)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}
+.chip{border:1px solid var(--line);background:var(--cream);border-radius:999px;padding:5px 12px;font-size:13.5px;font-weight:500}
 
-/* projects */
-.proj-list{display:grid;gap:14px}
-.proj{display:grid;grid-template-columns:80px 1fr auto auto;gap:24px;align-items:center;padding:28px 30px;border-radius:26px;background:var(--glass);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);position:relative;overflow:hidden;isolation:isolate;transition:transform .4s,color .4s}
-.proj::before{content:"";position:absolute;inset:0;background:var(--ink);transform:scaleY(0);transform-origin:bottom;transition:transform .45s cubic-bezier(.2,.8,.2,1);z-index:-1}
-.proj:hover{color:#fff;transform:translateX(6px)}
-.proj:hover::before{transform:scaleY(1)}
-.proj .n{color:var(--muted)}
-.proj h3{font-size:clamp(30px,4.4vw,62px);letter-spacing:-.04em;line-height:1.05;font-weight:600}
-.proj:hover h3{font-family:var(--serif);font-style:italic;font-weight:300}
-.proj .where{color:var(--muted);text-align:right}
-.proj .go{width:56px;height:56px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center;font-size:22px;transition:transform .4s,background .3s}
-.proj:hover .go{transform:rotate(45deg);background:var(--grad);border-color:transparent}
-.preview{position:fixed;top:0;left:0;width:340px;pointer-events:none;z-index:40;opacity:0;transform:translate(-50%,-50%) scale(.8) rotate(-4deg);transition:opacity .25s,transform .35s cubic-bezier(.2,.8,.2,1)}
-.preview.on{opacity:1;transform:translate(-50%,-50%) scale(1) rotate(-3deg)}
-.pv{border-radius:18px;overflow:hidden;box-shadow:0 40px 70px -20px rgba(76,40,110,.5);background:#fff}
-.pv-bar{display:flex;gap:6px;align-items:center;padding:10px 12px;background:#F6EEF7}
-.pv-bar i{width:8px;height:8px;border-radius:50%;background:#D9C8E6}
-.pv-url{margin-left:8px;flex:1;background:#fff;border-radius:6px;padding:3px 10px;font-family:var(--mono);font-size:11px;color:#7A6A8A}
-.pv-art{height:200px;position:relative;display:grid;place-items:center;color:#fff;overflow:hidden}
-.pv-art b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:44px;position:relative;z-index:2;text-shadow:0 4px 20px rgba(0,0,0,.15)}
-.pv-art::before,.pv-art::after{content:"";position:absolute;border-radius:50%}
-.pv-art::before{width:180px;height:180px;background:rgba(255,255,255,.25);top:-60px;right:-40px;filter:blur(6px)}
-.pv-art::after{width:120px;height:120px;border:2px solid rgba(255,255,255,.5);bottom:-30px;left:30px}
-.more{margin-top:30px;color:var(--ink-2);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+/* projects — polaroids */
+.pols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 26px;padding:10px 0 24px}
+.pol{background:#fff;padding:14px 14px 18px;border-radius:6px;box-shadow:0 24px 40px -28px rgba(58,46,42,.55),0 0 0 1px rgba(58,46,42,.06);position:relative;transition:transform .4s cubic-bezier(.2,.8,.2,1),box-shadow .4s;display:block}
+.pol:nth-child(3n+1){transform:rotate(-2deg)}.pol:nth-child(3n+2){transform:rotate(1.5deg) translateY(14px)}.pol:nth-child(3n){transform:rotate(-1deg)}
+.pol:hover{transform:rotate(0) translateY(-8px) scale(1.02);box-shadow:0 40px 60px -30px rgba(58,46,42,.6);z-index:2}
+.pol .tape{width:90px;height:26px;top:-12px}
+.shot{border-radius:4px;overflow:hidden;aspect-ratio:4/3;display:flex;flex-direction:column}
+.shot .bb{display:flex;gap:5px;align-items:center;padding:8px 10px;background:rgba(255,255,255,.55)}
+.shot .bb i{width:7px;height:7px;border-radius:50%;background:rgba(58,46,42,.25)}
+.shot .bb span{margin-left:6px;font-size:10.5px;color:var(--soft);background:rgba(255,255,255,.7);padding:2px 8px;border-radius:5px}
+.shot .art{flex:1;display:grid;place-items:center;position:relative}
+.shot .art b{font-family:var(--serif);font-weight:400;font-size:clamp(26px,2.6vw,34px);color:var(--ink);text-align:center;padding:0 12px;position:relative;z-index:1}
+.shot .art::before{content:"";position:absolute;width:55%;aspect-ratio:1;border-radius:50%;background:rgba(255,255,255,.35)}
+.pol .cap{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.pol .cap .hand{font-size:25px;color:var(--ink)}
+.pol .cap small{font-size:12px;color:var(--soft);font-weight:600}
+.pol .go{position:absolute;right:22px;top:58px;width:38px;height:38px;border-radius:50%;background:var(--ink);color:var(--cream);display:grid;place-items:center;font-size:15px;opacity:0;transform:scale(.6);transition:all .3s}
+.pol:hover .go{opacity:1;transform:none}
+.pol.more{background:var(--beige);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:100%;border:2px dashed rgba(107,79,63,.3);box-shadow:none}
+.pol.more .n{font-family:var(--serif);font-size:72px;line-height:1;color:var(--mocha)}
+.pol.more p{color:var(--soft);font-size:14.5px;max-width:220px;margin-top:8px}
 
 /* process */
-.process{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.step{padding:28px;border-radius:26px;background:var(--glass);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.85);position:relative}
-.step::after{content:"";position:absolute;left:28px;top:0;width:44px;height:4px;border-radius:0 0 4px 4px;background:var(--grad)}
-.step .mono{color:var(--accent)}
-.step h4{font-size:26px;letter-spacing:-.03em;margin:12px 0 10px;font-weight:600}
-.step p{color:var(--ink-2);font-size:15.5px}
-.ai-strip{margin-top:40px;background:linear-gradient(120deg,#C9B6F2,#F6B8CF 55%,#FFCBA8);color:var(--ink);border-radius:30px;padding:clamp(28px,4vw,50px);display:grid;grid-template-columns:1.2fr 1fr;gap:30px;align-items:center;position:relative;overflow:hidden}
-.ai-strip::after{content:"✺";position:absolute;right:-30px;top:-70px;font-size:260px;color:#fff;opacity:.35;animation:spin 30s linear infinite}
-.ai-strip h3{font-size:clamp(28px,3vw,42px);letter-spacing:-.03em;line-height:1.12;font-weight:600;position:relative}
-.ai-strip .pills{position:relative}
-.ai-strip .pill{background:rgba(255,255,255,.6);border-color:rgba(255,255,255,.8)}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;position:relative}
+.path::before{content:"";position:absolute;left:6%;right:6%;top:31px;border-top:2px dashed rgba(107,79,63,.3)}
+.stp{text-align:center;position:relative}
+.stp .c{width:62px;height:62px;border-radius:50%;margin:0 auto 18px;display:grid;place-items:center;font-family:var(--serif);font-size:24px;border:1px solid var(--line);position:relative;z-index:1}
+.stp:nth-child(1) .c{background:var(--rose-l)}.stp:nth-child(2) .c{background:var(--butter-l)}.stp:nth-child(3) .c{background:var(--sage-l)}.stp:nth-child(4) .c{background:var(--lilac-l)}
+.stp h4{font-family:var(--serif);font-weight:400;font-size:26px;margin-bottom:6px}
+.stp p{color:var(--soft);font-size:14.5px;max-width:250px;margin:0 auto}
+.ai{margin-top:46px;background:var(--sage-l);border-radius:var(--r);padding:clamp(24px,4vw,38px);display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap;border:1px solid var(--line)}
+.ai h3{font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.6vw,34px);line-height:1.2;max-width:520px}
+.ai h3 em{color:var(--mocha)}
 
-/* contact */
-.contact{background:linear-gradient(170deg,#2E1F45,#1E1230);color:#F5EEF8;margin-top:clamp(90px,12vw,160px);padding:clamp(80px,10vw,140px) 0 40px;border-radius:44px 44px 0 0;position:relative;overflow:hidden}
-.contact::before,.contact::after{content:"";position:absolute;border-radius:50%;filter:blur(80px);opacity:.55}
-.contact::before{width:520px;height:520px;background:#9C7FE0;right:-120px;top:-180px}
-.contact::after{width:420px;height:420px;background:#E37BAE;left:-140px;bottom:-200px;opacity:.35}
-.contact .wrap{position:relative;z-index:1}
-.big{font-size:clamp(60px,12vw,196px);line-height:.92;letter-spacing:-.055em;font-weight:700;position:relative}
-.big em{font-weight:300}
-.contact-row{margin-top:60px;display:flex;gap:14px;flex-wrap:wrap;position:relative}
-.contact .btn{border-color:rgba(245,238,248,.3);color:#F5EEF8;padding:16px 24px;font-size:16px;background:rgba(255,255,255,.06)}
-.contact .btn:hover{background:#F5EEF8;color:var(--ink)}
-.contact .btn.solid{background:var(--grad);border-color:transparent;color:#fff}
-.contact .btn.solid:hover{background:#F5EEF8;color:var(--ink)}
-.btn.missing{border-style:dashed;opacity:.6}
-.foot{margin-top:110px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;color:#A893C0;border-top:1px solid rgba(245,238,248,.12);padding-top:26px;position:relative}
-.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,120px);opacity:0;background:var(--grad);color:#fff;padding:12px 22px;border-radius:999px;font-weight:700;z-index:90;transition:transform .4s cubic-bezier(.2,.8,.2,1),opacity .3s}
-.toast.show{transform:translate(-50%,0);opacity:1}
-
-/* cursor */
-.cursor{position:fixed;top:0;left:0;width:12px;height:12px;border-radius:50%;background:var(--grad);pointer-events:none;z-index:120;transform:translate(-50%,-50%);transition:width .25s,height .25s,opacity .25s}
-.cursor.big{width:54px;height:54px;opacity:.35}
-@media (hover:none),(pointer:coarse){.cursor,.preview{display:none}}
+/* contact — envelope */
+.env{margin-top:clamp(80px,10vw,130px);background:var(--mocha);color:var(--cream);border-radius:36px 36px 0 0;padding:clamp(60px,8vw,110px) 0 34px;position:relative;overflow:hidden}
+.env::before{content:"";position:absolute;inset:0;background:linear-gradient(160deg,transparent 49.6%,rgba(255,255,255,.06) 50%,transparent 50.4%),linear-gradient(20deg,transparent 49.6%,rgba(255,255,255,.06) 50%,transparent 50.4%);pointer-events:none}
+.env .wrap{position:relative}
+.card-l{background:var(--paper);color:var(--ink);border-radius:24px;padding:clamp(28px,5vw,56px);max-width:900px;margin:0 auto;position:relative;box-shadow:0 40px 70px -40px rgba(0,0,0,.6);transform:rotate(-1deg)}
+.stamp{position:absolute;top:24px;right:24px;width:86px;height:100px;background:var(--rose-l);border:3px dotted var(--rose);display:grid;place-items:center;transform:rotate(6deg);font-family:var(--hand);font-size:20px;color:var(--mocha);text-align:center;line-height:1}
+.card-l .to{font-family:var(--hand);font-size:28px;color:var(--mocha)}
+.card-l h2{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,92px);line-height:1;margin:8px 0 18px;max-width:640px}
+.card-l h2 em{color:var(--mocha)}
+.card-l p{color:var(--soft);max-width:520px}
+.card-l .row .btn{border-color:var(--line)}
+.copied{display:inline-block;margin-left:6px;font-family:var(--hand);font-size:20px;color:#7FA36F;opacity:0;transition:opacity .3s}
+.copied.on{opacity:1}
+.foot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;margin-top:70px;padding-top:24px;border-top:1px solid rgba(244,238,230,.15);font-size:13.5px;color:#D8CABE}
+.foot .hand{font-size:22px;color:var(--cream)}
 
 /* responsive */
-@media (max-width:980px){
-  .hero{grid-template-columns:1fr;padding-top:120px}
-  .stage{max-width:520px;margin:30px auto 60px}
-  .badge{left:-20px;width:110px;height:110px}
-  .about,.job,.ai-strip{grid-template-columns:1fr}
-  .job-meta{position:static}
-  .process,.skills{grid-template-columns:1fr 1fr}
-  .nav-links .hide-m{display:none}
-  .scroll-hint{display:none}
+@media (max-width:1000px){
+  .t-name{grid-column:span 12;grid-row:auto}
+  .t-photo{grid-column:span 12;grid-row:auto}
+  .arch{width:min(200px,60%)}
+  .t-status,.t-time,.t-stat,.t-stat2{grid-column:span 6}
+  .about,.job-card{grid-template-columns:1fr}
+  .notes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .shelf,.pols{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .path{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}
+  .path::before{display:none}
 }
-@media (max-width:640px){
-  .cards,.process,.skills,.stats{grid-template-columns:1fr}
-  .proj{grid-template-columns:36px 1fr auto;gap:12px;padding:22px 20px}
-  .proj .where{display:none}
-  .proj .go{width:44px;height:44px;font-size:18px}
-  .ed-body{font-size:12px;min-height:320px}
-  .nav-links{gap:14px}
-  .clock{display:none}
-  nav{padding-left:18px}
-  .blobs i{filter:blur(70px)}
+@media (max-width:600px){
+  .links a:not(.cta){display:none}
+  .t-status,.t-time,.t-stat,.t-stat2{grid-column:span 6;padding:20px}
+  .big{font-size:34px}.t-status .big{font-size:22px}
+  .notes,.shelf,.pols{grid-template-columns:1fr}
+  .pol:nth-child(n){transform:none}
+  .doodle{width:60px;right:18px;top:18px}
+  .stamp{width:64px;height:76px;font-size:16px;top:16px;right:16px}
+  .card-l{transform:none}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition:none!important}
-  .reveal{opacity:1;transform:none}
+  .reveal,.tile{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
 
-<!--
-  ============================================================
-  EDIT HERE ↓  — apni details yahan bharo (script ke andar PROFILE object).
-  Search karo:  const PROFILE
-  ============================================================
--->
+<div class="wrap">
+  <header class="top">
+    <div class="bar">
+      <a href="#top" class="logo">priya<span>.</span></a>
+      <nav class="links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="cta">Say hello ✿</a>
+      </nav>
+    </div>
+  </header>
 
-<div class="blobs" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-<div class="cursor" id="cursor"></div>
+  <!-- HERO BENTO -->
+  <div class="bento" id="top">
+    <div class="tile t-name" style="animation-delay:.05s">
+      <svg class="doodle" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#6B4F3F" stroke-width="2.2" stroke-linecap="round"><path d="M50 8v20M50 72v20M8 50h20M72 50h20M21 21l14 14M65 65l14 14M79 21L65 35M35 65L21 79"/></g><circle cx="50" cy="50" r="9" fill="#DDB1A9"/></svg>
+      <div>
+        <span class="hi">hi, I'm ~</span>
+        <h1>Priya <em>Malviya</em></h1>
+        <p>A web developer from <b>Indore, India</b>, building <b>WordPress</b> plugins, <b>Shopify</b> storefronts and pixel-true <b>Figma-to-web</b> sites for clients across Europe, Australia & India.</p>
+      </div>
+      <div class="row">
+        <a href="#projects" class="btn dark">See my work ↗</a>
+        <a href="#contact" class="btn">Get in touch</a>
+      </div>
+    </div>
 
-<nav id="nav">
-  <a href="#top" class="logo">priya<b></b></a>
-  <div class="nav-links">
-    <span class="mono clock" id="clock">Indore · --:-- IST</span>
-    <a href="#about" class="hide-m">About</a>
-    <a href="#work" class="hide-m">Work</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact" class="btn solid">Let's talk <span class="arr">↗</span></a>
+    <div class="tile t-photo" style="animation-delay:.15s">
+      <div class="arch">
+        <b>PM</b>
+        <svg class="flower" viewBox="0 0 100 100" aria-hidden="true"><g fill="#F7EBCD"><circle cx="50" cy="22" r="18"/><circle cx="78" cy="50" r="18"/><circle cx="50" cy="78" r="18"/><circle cx="22" cy="50" r="18"/></g><circle cx="50" cy="50" r="13" fill="#6B4F3F"/></svg>
+        <svg class="flower f2" viewBox="0 0 100 100" aria-hidden="true"><g fill="#DFE6D7"><circle cx="50" cy="22" r="18"/><circle cx="78" cy="50" r="18"/><circle cx="50" cy="78" r="18"/><circle cx="22" cy="50" r="18"/></g><circle cx="50" cy="50" r="13" fill="#AEBEA3"/></svg>
+      </div>
+      <span class="cap">designer + developer</span>
+    </div>
+
+    <div class="tile t-status" style="animation-delay:.25s">
+      <span class="lbl"><span class="dot"></span> STATUS</span>
+      <div class="big">Open to new projects</div>
+      <div class="sub">Freelance & full-time</div>
+    </div>
+    <div class="tile t-time" style="animation-delay:.3s">
+      <span class="lbl">☼ INDORE, INDIA</span>
+      <div class="big" id="clock">--:--</div>
+      <div class="sub">IST · UTC+5:30</div>
+    </div>
+    <div class="tile t-stat" style="animation-delay:.35s">
+      <span class="lbl">PROJECTS</span>
+      <div class="big">50+<small>& counting</small></div>
+      <div class="sub">at Stack IT Labs</div>
+    </div>
+    <div class="tile t-stat2" style="animation-delay:.4s">
+      <span class="lbl">EXPERIENCE</span>
+      <div class="big">2 yrs<small>pro</small></div>
+      <div class="sub">EU · Australia · India clients</div>
+    </div>
   </div>
-</nav>
+</div>
 
-<header class="wrap hero" id="top">
-  <div>
-    <div class="hello mono"><span class="pulse"></span> Namaste — open to freelance & full-time roles</div>
-    <h1>
-      <span class="line"><span>Priya</span></span>
-      <span class="line"><span><em>Malviya</em></span></span>
-    </h1>
-    <p class="hero-sub">Web developer from <strong>Indore, India</strong>. I build <strong>WordPress</strong> plugins, <strong>Shopify</strong> storefronts and pixel-true <strong>Figma-to-web</strong> sites for clients across Europe, Australia & India.</p>
-    <div class="hero-cta">
-      <a href="#projects" class="btn solid">See my work <span class="arr">↗</span></a>
-      <a href="#contact" class="btn">Get in touch</a>
-    </div>
-    <div class="tags">
-      <span class="tag">WordPress</span><span class="tag">Custom Plugins</span><span class="tag">WooCommerce</span><span class="tag">Shopify / Liquid</span><span class="tag">Figma → Web</span>
-    </div>
-  </div>
-
-  <div class="stage">
-    <div class="sticker">50+ projects · 2 yrs ✦</div>
-    <div class="editor">
-      <div class="ed-top"><i></i><i></i><i></i><span>~/priya/about.js</span></div>
-      <div class="ed-body" id="code"></div>
-    </div>
-    <div class="badge" aria-hidden="true">
-      <svg viewBox="0 0 200 200">
-        <defs><path id="circ" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
-        <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9C7FE0"/><stop offset=".55" stop-color="#E37BAE"/><stop offset="1" stop-color="#F5A27A"/></linearGradient></defs>
-        <circle cx="100" cy="100" r="98" fill="url(#bg)"/>
-        <text font-family="JetBrains Mono" font-size="15.5" letter-spacing="3.2" fill="#FFFFFF"><textPath href="#circ">DESIGN ✦ DEVELOP ✦ DELIVER ✦ REPEAT ✦ </textPath></text>
-      </svg>
-      <div class="core">🌸</div>
-    </div>
-  </div>
-  <div class="scroll-hint mono"><span class="bar"></span> scroll</div>
-</header>
-
-<div class="mq-wrap"><div class="marquee" aria-hidden="true">
-  <div class="track" id="track"></div>
-</div></div>
+<div class="ribbon" aria-hidden="true"><div class="track" id="track"></div></div>
 
 <!-- ABOUT -->
 <section id="about" class="wrap">
-  <div class="sec-head reveal">
+  <div class="head reveal">
     <h2>A little <em>about</em> me</h2>
-    <span class="mono idx">(01) — About</span>
+    <span class="note">the short version, written like a letter ✉</span>
   </div>
   <div class="about">
-    <p class="about-lead reveal">I turn <em>designs</em> into fast, responsive websites — and client requirements into <em>custom functionality</em> that just works.</p>
-    <div class="about-body reveal">
-      <p>For the past 2 years I've been a Web Developer at <strong>Stack IT Labs</strong>, where I've worked on <strong>50+ projects</strong> — delivering responsive websites, custom CMS solutions and e-commerce experiences.</p>
-      <p>I work across WordPress, custom plugin development, PHP, WooCommerce, Shopify/Liquid and Wix — and I translate Figma designs into clean, responsive interfaces, with Photoshop for visual assets.</p>
-      <p>I work directly with international clients: clarifying requirements, handling feedback and keeping projects moving. AI tools are part of my daily workflow for coding, debugging and research.</p>
+    <div class="letter reveal">
+      <span class="tape"></span>
+      <p>Hello there! For the past 2 years I've been a Web Developer at Stack IT Labs, where I've worked on 50+ projects — responsive websites, custom CMS solutions and e-commerce stores.</p>
+      <p>I love turning Figma designs into clean, responsive pages, and turning client requirements into custom functionality that just works.</p>
+      <span class="sign">— Priya</span>
     </div>
-  </div>
-  <div class="stats">
-    <div class="stat reveal"><div class="num" data-count="2">2<sup>yrs</sup></div><p>Professional experience</p></div>
-    <div class="stat reveal"><div class="num" data-count="50">50<sup>+</sup></div><p>Projects worked on</p></div>
-    <div class="stat reveal"><div class="num" data-count="3">3<sup>regions</sup></div><p>Europe · Australia · India</p></div>
+    <div class="facts">
+      <div class="fact reveal"><div class="ic" style="background:var(--rose-l)">⚙️</div><div><h4>WordPress & custom plugins</h4><p>Plugins, shortcodes, CPTs, ACF, themes & child themes with PHP and Elementor.</p></div></div>
+      <div class="fact reveal"><div class="ic" style="background:var(--butter-l)">🛍️</div><div><h4>E-commerce</h4><p>WooCommerce layouts, variations, pricing and checkout; Shopify storefronts with Liquid.</p></div></div>
+      <div class="fact reveal"><div class="ic" style="background:var(--sage-l)">🎨</div><div><h4>Design → development</h4><p>Figma to responsive web, visual assets in Figma & Photoshop.</p></div></div>
+      <div class="fact reveal"><div class="ic" style="background:var(--lilac-l)">🌍</div><div><h4>International clients</h4><p>Requirements, feedback and project updates — directly with clients.</p></div></div>
+    </div>
   </div>
 </section>
 
 <!-- EXPERIENCE -->
 <section id="work" class="wrap">
-  <div class="sec-head reveal">
-    <h2>What I <em>do</em></h2>
-    <span class="mono idx">(02) — Experience</span>
+  <div class="head reveal">
+    <h2>Where I <em>work</em></h2>
+    <span class="note">what my days look like, pinned to the board 📌</span>
   </div>
-  <div class="job">
-    <div class="job-meta reveal">
-      <span class="mono" style="color:var(--muted)">Current role</span>
+  <div class="job-card reveal">
+    <div>
       <h3>Stack IT Labs</h3>
-      <div class="role">Web Developer</div>
-      <div style="color:var(--muted)">CMS & web development agency · Indore</div>
-      <div class="chip-live mono"><span class="pulse"></span> 2 years</div>
+      <div class="meta">Web Developer · CMS & web development agency, Indore</div>
+      <span class="pill">2 years · 50+ projects</span>
     </div>
-    <div class="cards">
-      <div class="card reveal">
-        <div class="ico" style="background:#EDE4FC">⚙️</div>
-        <h4>WordPress & Plugins</h4>
-        <ul>
-          <li>Custom plugins & bespoke functionality</li>
-          <li>Shortcodes, CPTs, dynamic fields, ACF</li>
-          <li>Admin & frontend workflows</li>
-          <li>Themes & child themes — PHP, JS, Elementor</li>
-        </ul>
-      </div>
-      <div class="card reveal">
-        <div class="ico" style="background:#FCE3EC">🛒</div>
-        <h4>E-commerce</h4>
-        <ul>
-          <li>WooCommerce product layouts & variations</li>
-          <li>Pricing logic & checkout flows</li>
-          <li>Shopify storefronts with Liquid & sections</li>
-          <li>Collections, navigation, Replo pages</li>
-        </ul>
-      </div>
-      <div class="card reveal">
-        <div class="ico" style="background:#E2F3E9">🎨</div>
-        <h4>Design → Development</h4>
-        <ul>
-          <li>Figma designs to responsive pages</li>
-          <li>Visual assets in Figma & Photoshop</li>
-          <li>Cross-browser & responsive testing</li>
-          <li>Usability & performance improvements</li>
-        </ul>
-      </div>
-      <div class="card reveal">
-        <div class="ico" style="background:#FFE8D8">🤝</div>
-        <h4>Clients & Workflow</h4>
-        <ul>
-          <li>Direct work with international clients</li>
-          <li>Requirements, feedback & project updates</li>
-          <li>Git/GitHub — branches, commits, PRs</li>
-          <li>Frontend & backend troubleshooting</li>
-        </ul>
-      </div>
-    </div>
+    <div class="quote">“Delivering responsive websites, custom CMS solutions, e-commerce experiences and tailored functionality for clients around the world.”</div>
+  </div>
+  <div class="notes">
+    <div class="sticky reveal"><span class="pin"></span><h4>WordPress</h4><ul><li>Custom plugins & features</li><li>Shortcodes, CPTs, ACF</li><li>Admin & frontend workflows</li><li>Themes & child themes</li></ul></div>
+    <div class="sticky reveal"><span class="pin"></span><h4>E-commerce</h4><ul><li>WooCommerce layouts</li><li>Variations & pricing logic</li><li>Checkout flows</li><li>Shopify + Liquid + Replo</li></ul></div>
+    <div class="sticky reveal"><span class="pin"></span><h4>Design</h4><ul><li>Figma → responsive pages</li><li>Assets in Photoshop</li><li>Cross-browser testing</li><li>Usability & performance</li></ul></div>
+    <div class="sticky reveal"><span class="pin"></span><h4>Teamwork</h4><ul><li>Direct client communication</li><li>Git/GitHub, branches, PRs</li><li>Frontend & backend debugging</li><li>AI-assisted workflow</li></ul></div>
   </div>
 </section>
 
 <!-- SKILLS -->
 <section id="skills" class="wrap">
-  <div class="sec-head reveal">
-    <h2>The <em>toolkit</em></h2>
-    <span class="mono idx">(03) — Skills</span>
+  <div class="head reveal">
+    <h2>My <em>toolkit</em></h2>
+    <span class="note">things I reach for every day ✎</span>
   </div>
-  <div class="skills reveal">
-    <div class="sk"><span class="mono">01 / CMS</span><h4>CMS & E-commerce</h4><div class="pills"><span class="pill">WordPress</span><span class="pill">Shopify</span><span class="pill">WooCommerce</span><span class="pill">Wix</span><span class="pill">Elementor</span><span class="pill">Replo</span></div></div>
-    <div class="sk"><span class="mono">02 / Backend</span><h4>WordPress & PHP</h4><div class="pills"><span class="pill">Custom Plugins</span><span class="pill">PHP</span><span class="pill">Child Themes</span><span class="pill">Shortcodes</span><span class="pill">CPT</span><span class="pill">ACF</span><span class="pill">AJAX</span></div></div>
-    <div class="sk"><span class="mono">03 / Shopify</span><h4>Shopify</h4><div class="pills"><span class="pill">Liquid</span><span class="pill">Theme Sections</span><span class="pill">Collections</span><span class="pill">Product Setup</span><span class="pill">Storefronts</span></div></div>
-    <div class="sk"><span class="mono">04 / Frontend</span><h4>Frontend</h4><div class="pills"><span class="pill">HTML5</span><span class="pill">CSS3</span><span class="pill">JavaScript</span><span class="pill">Bootstrap</span><span class="pill">Responsive Design</span></div></div>
-    <div class="sk"><span class="mono">05 / Design</span><h4>Design</h4><div class="pills"><span class="pill">Figma</span><span class="pill">Photoshop</span><span class="pill">UI Implementation</span><span class="pill">Design → Dev</span></div></div>
-    <div class="sk"><span class="mono">06 / Tools</span><h4>Integrations & Tools</h4><div class="pills"><span class="pill">REST APIs</span><span class="pill">3rd-party Integrations</span><span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">VS Code</span><span class="pill">DevTools</span></div></div>
+  <div class="shelf">
+    <div class="sk reveal"><div class="top"><h4>CMS & E-commerce</h4><span class="num">01</span></div><div class="chips"><span class="chip">WordPress</span><span class="chip">Shopify</span><span class="chip">WooCommerce</span><span class="chip">Wix</span><span class="chip">Elementor</span><span class="chip">Replo</span></div></div>
+    <div class="sk reveal"><div class="top"><h4>WordPress & PHP</h4><span class="num">02</span></div><div class="chips"><span class="chip">Custom Plugins</span><span class="chip">PHP</span><span class="chip">Child Themes</span><span class="chip">Shortcodes</span><span class="chip">CPT</span><span class="chip">ACF</span><span class="chip">AJAX</span></div></div>
+    <div class="sk reveal"><div class="top"><h4>Shopify</h4><span class="num">03</span></div><div class="chips"><span class="chip">Liquid</span><span class="chip">Theme Sections</span><span class="chip">Collections</span><span class="chip">Product Setup</span><span class="chip">Storefronts</span></div></div>
+    <div class="sk reveal"><div class="top"><h4>Frontend</h4><span class="num">04</span></div><div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Bootstrap</span><span class="chip">Responsive Design</span></div></div>
+    <div class="sk reveal"><div class="top"><h4>Design</h4><span class="num">05</span></div><div class="chips"><span class="chip">Figma</span><span class="chip">Photoshop</span><span class="chip">UI Implementation</span><span class="chip">Design → Dev</span></div></div>
+    <div class="sk reveal"><div class="top"><h4>Tools & AI</h4><span class="num">06</span></div><div class="chips"><span class="chip">REST APIs</span><span class="chip">Git & GitHub</span><span class="chip">VS Code</span><span class="chip">DevTools</span><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">OpenCode</span></div></div>
   </div>
 </section>
 
 <!-- PROJECTS -->
 <section id="projects" class="wrap">
-  <div class="sec-head reveal">
+  <div class="head reveal">
     <h2>Selected <em>work</em></h2>
-    <span class="mono idx">(04) — Projects</span>
+    <span class="note">50+ projects so far — here are a few of the websites I've worked on ♡</span>
   </div>
-  <p class="about-lead reveal" style="margin-bottom:40px;max-width:900px">50+ projects so far — here are <em>a few of the websites</em> I've worked on.</p>
-  <div class="proj-list" id="projList"></div>
-  <p class="more reveal"><span class="mono" style="color:var(--accent)">+ 45 more</span> These are just a few — I've worked on 50+ client websites and CMS / e-commerce projects. More links available on request.</p>
+  <div class="pols" id="pols"></div>
 </section>
-
-<div class="preview" id="preview">
-  <div class="pv">
-    <div class="pv-bar"><i></i><i></i><i></i><span class="pv-url" id="pvUrl"></span></div>
-    <div class="pv-art" id="pvArt"><b id="pvName"></b></div>
-  </div>
-</div>
 
 <!-- PROCESS -->
 <section id="process" class="wrap">
-  <div class="sec-head reveal">
+  <div class="head reveal">
     <h2>How I <em>work</em></h2>
-    <span class="mono idx">(05) — Process</span>
+    <span class="note">from first chat to launch day ✈</span>
   </div>
-  <div class="process">
-    <div class="step reveal"><span class="mono">Step 01</span><h4>Understand</h4><p>Talk with the client, clarify requirements and turn business needs into clear development tasks.</p></div>
-    <div class="step reveal"><span class="mono">Step 02</span><h4>Design</h4><p>Work from Figma — or create assets in Figma & Photoshop — so the build matches the vision.</p></div>
-    <div class="step reveal"><span class="mono">Step 03</span><h4>Build</h4><p>Themes, plugins, storefronts and custom features — versioned with Git, reviewed through PRs.</p></div>
-    <div class="step reveal"><span class="mono">Step 04</span><h4>Test & Ship</h4><p>Responsive & cross-browser checks, performance fixes, then clear updates to the client.</p></div>
+  <div class="path">
+    <div class="stp reveal"><div class="c">1</div><h4>Understand</h4><p>Talk with the client and turn business needs into clear tasks.</p></div>
+    <div class="stp reveal"><div class="c">2</div><h4>Design</h4><p>Work from Figma, or create assets in Figma & Photoshop.</p></div>
+    <div class="stp reveal"><div class="c">3</div><h4>Build</h4><p>Themes, plugins, storefronts and custom features, versioned with Git.</p></div>
+    <div class="stp reveal"><div class="c">4</div><h4>Test & ship</h4><p>Responsive & cross-browser checks, then clear updates to the client.</p></div>
   </div>
-  <div class="ai-strip reveal">
-    <h3>AI-assisted workflow — faster debugging, cleaner code, better research.</h3>
-    <div class="pills"><span class="pill">Claude</span><span class="pill">ChatGPT</span><span class="pill">OpenCode</span><span class="pill">AI-assisted coding</span><span class="pill">Debugging</span><span class="pill">Documentation</span></div>
+  <div class="ai reveal">
+    <h3>An <em>AI-assisted</em> workflow for faster debugging, cleaner code and better research.</h3>
+    <div class="chips"><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">OpenCode</span><span class="chip">Documentation</span></div>
   </div>
 </section>
 
 <!-- CONTACT -->
-<footer class="contact" id="contact">
+<footer class="env" id="contact">
   <div class="wrap">
-    <span class="mono" style="color:var(--accent);position:relative">(06) — Contact</span>
-    <div class="big reveal" style="margin-top:24px">Let's build<br>something <em>great.</em></div>
-    <div class="contact-row reveal" id="contactRow"></div>
-    <div class="foot mono">
+    <div class="card-l reveal">
+      <div class="stamp">hello<br>from<br>Indore</div>
+      <span class="to">Dear you,</span>
+      <h2>Let's make something <em>lovely</em> together.</h2>
+      <p>Have a website, store or plugin in mind? I'd love to hear about it. Speaking Hindi & English.</p>
+      <div class="row" id="contactRow"></div>
+    </div>
+    <div class="foot">
       <span>© <span id="yr"></span> Priya Malviya</span>
-      <span>Hindi · English</span>
-      <span>Designed & built in Indore ✦</span>
+      <span class="hand">made with ♡ in Indore</span>
       <a href="#top">Back to top ↑</a>
     </div>
   </div>
 </footer>
 
-<div class="toast" id="toast">Email copied ✓</div>
-
 <script>
-/* =========================================================
-   ✏️  EDIT HERE — apni contact details bharo.
-   Khali ("") chhodoge to wo button hide ho jayega.
-   resume: agar resume.pdf isi folder me rakhogi to "resume.pdf" likho,
-           warna "" chhod do (button hide ho jayega).
-   ========================================================= */
+/* ✏️ EDIT HERE — contact details (khali "" chhodoge to button hide ho jayega) */
 const PROFILE = {
   email:    "priyamalviya2328@gmail.com",
   phone:    "+91 9303002328",
   linkedin: "https://www.linkedin.com/in/priya-malviya-09776534b",
-  github:   "",            // optional — e.g. "https://github.com/your-handle"
-  resume:   ""             // optional — e.g. "resume.pdf"
+  github:   ""
 };
 
 /* Projects — add/remove freely */
 const PROJECTS = [
-  { name:"R3 Wheels",                 url:"https://r3-wheels.de/",       where:"Germany",     color:"linear-gradient(135deg,#9C7FE0,#E37BAE)" },
-  { name:"Blue Oak NX",               url:"https://www.blueoaknx.com/",  where:"Client site", color:"linear-gradient(135deg,#7FA7E8,#B9A4F0 60%,#F6B8CF)" },
-  { name:"Flame Institute",           url:"https://flameifsm.com/",      where:"India",       color:"linear-gradient(135deg,#E37BAE,#F5A27A 60%,#FFD59A)" },
-  { name:"Intecso",                   url:"https://www.intecso.ch/",     where:"Switzerland", color:"linear-gradient(135deg,#6FBF9C,#A8DCC0 55%,#F2E6A8)" },
-  { name:"WYZ Company",               url:"https://wyzcompany.com/",     where:"Client site", color:"linear-gradient(135deg,#8A63C9,#C9B6F2 60%,#FCE3EC)" }
+  { name:"R3 Wheels",       url:"https://r3-wheels.de/",      where:"Germany",     bg:"linear-gradient(145deg,#F2DCD6,#DDB1A9)" },
+  { name:"Blue Oak NX",     url:"https://www.blueoaknx.com/", where:"Client site", bg:"linear-gradient(145deg,#E8E1EF,#C9BCD9)" },
+  { name:"Flame Institute", url:"https://flameifsm.com/",     where:"India",       bg:"linear-gradient(145deg,#F7EBCD,#EFD9A6)" },
+  { name:"Intecso",         url:"https://www.intecso.ch/",    where:"Switzerland", bg:"linear-gradient(145deg,#DFE6D7,#AEBEA3)" },
+  { name:"WYZ Company",     url:"https://wyzcompany.com/",    where:"Client site", bg:"linear-gradient(145deg,#EADFD1,#D3C1AE)" }
 ];
 
-/* ---------- typing code ---------- */
-const lines = [
-  ['c','// hello world 👋'],
-  ['raw','<span class="k">const</span> priya = {'],
-  ['raw','  role: <span class="s">"Web Developer"</span>,'],
-  ['raw','  basedIn: <span class="s">"Indore, India"</span>,'],
-  ['raw','  experience: <span class="p">2</span>, <span class="c">// years</span>'],
-  ['raw','  projects: <span class="p">50</span> + <span class="c">// and counting</span>'],
-  ['raw','  stack: [<span class="s">"WordPress"</span>, <span class="s">"Shopify"</span>,'],
-  ['raw','          <span class="s">"WooCommerce"</span>, <span class="s">"PHP"</span>],'],
-  ['raw','  designs: [<span class="s">"Figma"</span>, <span class="s">"Photoshop"</span>],'],
-  ['raw','  clients: [<span class="s">"🇪🇺"</span>, <span class="s">"🇦🇺"</span>, <span class="s">"🇮🇳"</span>],'],
-  ['raw','  coffee: <span class="k">true</span>'],
-  ['raw','};'],
-  ['raw','priya.<span class="p">build</span>(<span class="s">"your next site"</span>);']
-];
-const codeEl = document.getElementById('code');
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-function renderLine(i, html){ return '<span class="ln">' + String(i+1).padStart(2,' ') + '</span>' + html + '\n'; }
-function lineHTML(l){ return l[0]==='c' ? '<span class="c">' + l[1] + '</span>' : l[1]; }
-if(reduce){ codeEl.innerHTML = lines.map((l,i)=>renderLine(i,lineHTML(l))).join(''); }
-else{
-  let i=0, done='';
-  (function next(){
-    if(i>=lines.length){ codeEl.innerHTML = done + '<span class="caret"></span>'; return; }
-    const html = lineHTML(lines[i]);
-    // type visible text char by char, keeping tags intact
-    const tokens = html.match(/<[^>]+>|&[^;]+;|[\s\S]/gu);
-    let j=0, cur='';
-    (function type(){
-      if(j>=tokens.length){ done += renderLine(i,cur); i++; setTimeout(next,120); return; }
-      cur += tokens[j]; j++;
-      while(j<tokens.length && tokens[j].startsWith('<')){ cur+=tokens[j]; j++; }
-      codeEl.innerHTML = done + renderLine(i,cur).trimEnd() + '<span class="caret"></span>';
-      setTimeout(type, 18 + Math.random()*30);
-    })();
-  })();
-}
+{
+  const host = u => new URL(u).hostname.replace('www.','');
+  document.getElementById('pols').innerHTML = PROJECTS.map(p =>
+    '<a class="pol reveal" href="' + p.url + '" target="_blank" rel="noopener">' +
+      '<span class="tape"></span>' +
+      '<div class="shot" style="background:' + p.bg + '"><div class="bb"><i></i><i></i><i></i><span>' + host(p.url) + '</span></div>' +
+      '<div class="art"><b>' + p.name + '</b></div></div>' +
+      '<span class="go">↗</span>' +
+      '<div class="cap"><span class="hand">' + p.name + '</span><small>' + p.where + '</small></div>' +
+    '</a>').join('') +
+    '<div class="pol more reveal"><div class="n">45+</div><p>more client websites, stores & plugins — links available on request.</p></div>';
 
-/* ---------- marquee ---------- */
-const words = ['WordPress','<em>Shopify</em>','WooCommerce','<em>Custom Plugins</em>','Liquid','<em>Figma → Web</em>','Elementor','<em>PHP</em>','Responsive','<em>UI Design</em>'];
-const once = words.map(w=>'<span>' + w + '</span><span class="star">✺</span>').join('');
-document.getElementById('track').innerHTML = once + once;
+  const words = ['WordPress','<em>Shopify</em>','WooCommerce','<em>custom plugins</em>','Liquid','<em>Figma → web</em>','Elementor','<em>PHP</em>','responsive','<em>UI design</em>'];
+  const once = words.map(w => '<span>' + w + '</span><span class="s">✿</span>').join('');
+  document.getElementById('track').innerHTML = once + once;
 
-/* ---------- projects ---------- */
-const list = document.getElementById('projList');
-list.innerHTML = PROJECTS.map((p,i)=>
-  '<a class="proj reveal" href="' + p.url + '" target="_blank" rel="noopener" data-i="' + i + '">' +
-  '<span class="n mono">0' + (i+1) + '</span>' +
-  '<h3>' + p.name + '</h3>' +
-  '<span class="where mono">' + p.where + ' · ' + new URL(p.url).hostname.replace('www.','') + '</span>' +
-  '<span class="go">↗</span></a>').join('');
-
-const pv = document.getElementById('preview'), pvArt = document.getElementById('pvArt');
-let mx=0,my=0,px=0,py=0;
-list.querySelectorAll('.proj').forEach(el=>{
-  el.addEventListener('mouseenter',()=>{
-    const p = PROJECTS[el.dataset.i];
-    document.getElementById('pvUrl').textContent = new URL(p.url).hostname;
-    document.getElementById('pvName').textContent = p.name;
-    pvArt.style.background = p.color;
-    pv.classList.add('on');
+  const row = document.getElementById('contactRow');
+  let h = '';
+  if (PROFILE.email) h += '<button class="btn dark" id="copyMail">✉ ' + PROFILE.email + '</button><a class="btn" href="mailto:' + PROFILE.email + '">Send email ↗</a>';
+  if (PROFILE.linkedin) h += '<a class="btn" href="' + PROFILE.linkedin + '" target="_blank" rel="noopener">LinkedIn ↗</a>';
+  if (PROFILE.phone) h += '<a class="btn" href="https://wa.me/' + PROFILE.phone.replace(/\D/g,'') + '" target="_blank" rel="noopener">WhatsApp ↗</a>';
+  if (PROFILE.github) h += '<a class="btn" href="' + PROFILE.github + '" target="_blank" rel="noopener">GitHub ↗</a>';
+  row.innerHTML = h + '<span class="copied" id="copied">copied!</span>';
+  const cm = document.getElementById('copyMail');
+  if (cm) cm.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(PROFILE.email); } catch (e) {}
+    const c = document.getElementById('copied'); c.classList.add('on'); setTimeout(() => c.classList.remove('on'), 1600);
   });
-  el.addEventListener('mouseleave',()=>pv.classList.remove('on'));
-});
 
-/* ---------- cursor + preview follow ---------- */
-const cur = document.getElementById('cursor');
-addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
-(function loop(){ px+=(mx-px)*.14; py+=(my-py)*.14; pv.style.left=(px+190)+'px'; pv.style.top=py+'px'; requestAnimationFrame(loop); })();
-document.addEventListener('mouseover',e=>{ cur.classList.toggle('big', !!e.target.closest('a,button,.card,.sk')); });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
-/* ---------- contact buttons ---------- */
-const row = document.getElementById('contactRow');
-const btn = (label, href, cls='', extra='') => '<a class="btn ' + cls + '" href="' + href + '" ' + extra + '>' + label + ' <span class="arr">↗</span></a>';
-const missing = label => '';
-let html = '';
-html += PROFILE.email ? '<button class="btn solid" id="copyMail">' + PROFILE.email + ' <span class="arr">⧉</span></button>' + btn('Send email','mailto:'+PROFILE.email) : missing('email');
-html += PROFILE.linkedin ? btn('LinkedIn',PROFILE.linkedin,'','target="_blank" rel="noopener"') : missing('LinkedIn');
-html += PROFILE.phone ? btn('WhatsApp','https://wa.me/'+PROFILE.phone.replace(/\D/g,''),'','target="_blank" rel="noopener"') : missing('phone');
-if(PROFILE.github) html += btn('GitHub',PROFILE.github,'','target="_blank" rel="noopener"');
-if(PROFILE.resume) html += btn('Download résumé',PROFILE.resume,'','download');
-row.innerHTML = html || '<a class="btn solid" href="#projects">Explore my work <span class="arr">↗</span></a>';
-const cm = document.getElementById('copyMail');
-if(cm) cm.onclick = async()=>{ try{ await navigator.clipboard.writeText(PROFILE.email); }catch(e){} const t=document.getElementById('toast'); t.classList.add('show'); setTimeout(()=>t.classList.remove('show'),1800); };
-
-/* ---------- reveal + counters ---------- */
-const io = new IntersectionObserver(es=>es.forEach(e=>{
-  if(!e.isIntersecting) return;
-  e.target.classList.add('in');
-  const n = e.target.querySelector('[data-count]');
-  if(n && !n.dataset.done){
-    n.dataset.done=1; const to=+n.dataset.count, sup=n.querySelector('sup').outerHTML; let v=0;
-    n.innerHTML=0+sup; const step=Math.max(1,Math.ceil(to/25)); const t=setInterval(()=>{ v=Math.min(to,v+step); n.innerHTML=v+sup; if(v>=to) clearInterval(t); }, to>10?45:180);
-  }
-  io.unobserve(e.target);
-}),{threshold:.15});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-
-/* ---------- nav + clock + year ---------- */
-const nav = document.getElementById('nav');
-addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>30),{passive:true});
-function tick(){ document.getElementById('clock').textContent = 'Indore · ' + new Date().toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'2-digit',minute:'2-digit',hour12:false}) + ' IST'; }
-tick(); setInterval(tick,30000);
-document.getElementById('yr').textContent = new Date().getFullYear();
+  const tick = () => { document.getElementById('clock').textContent = new Date().toLocaleTimeString('en-IN', { timeZone:'Asia/Kolkata', hour:'2-digit', minute:'2-digit', hour12:true }); };
+  tick(); setInterval(tick, 30000);
+  document.getElementById('yr').textContent = new Date().getFullYear();
+}
 </script>
 </body>
 </html>
