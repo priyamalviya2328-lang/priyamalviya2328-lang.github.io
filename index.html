@@ -42,44 +42,66 @@ header.top{position:sticky;top:0;z-index:60;padding:14px 0}
 .links a.cta{background:var(--ink);color:var(--cream)}
 .links a.cta:hover{background:var(--mocha)}
 
-/* bento hero */
-.bento{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:minmax(120px,auto);gap:14px;margin-top:18px}
-.tile{background:var(--paper);border:1px solid var(--line);border-radius:var(--r);padding:26px;position:relative;overflow:hidden;opacity:0;transform:translateY(18px);animation:up .8s cubic-bezier(.2,.8,.2,1) forwards}
+/* hero */
+.hero{position:relative;margin-top:18px;border-radius:36px;overflow:hidden;padding:clamp(44px,6vw,84px) clamp(18px,4vw,60px) clamp(22px,3vw,30px);text-align:center;border:1px solid var(--line);
+  background:radial-gradient(55% 65% at 12% 18%,#F2DCD6 0,rgba(242,220,214,0) 70%),radial-gradient(45% 60% at 92% 25%,#DFE6D7 0,rgba(223,230,215,0) 70%),radial-gradient(55% 55% at 55% 105%,#F7EBCD 0,rgba(247,235,205,0) 70%),radial-gradient(35% 45% at 80% 85%,#E8E1EF 0,rgba(232,225,239,0) 70%),var(--paper)}
+.hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(107,79,63,.16) 1px,transparent 1.3px);background-size:22px 22px;-webkit-mask-image:radial-gradient(70% 70% at 50% 45%,#000 20%,transparent 80%);mask-image:radial-gradient(70% 70% at 50% 45%,#000 20%,transparent 80%);pointer-events:none}
+.hero > *{position:relative}
+.badge{display:inline-flex;align-items:center;gap:10px;padding:8px 16px 8px 12px;border-radius:999px;background:rgba(255,255,255,.7);border:1px solid var(--line);font-size:13.5px;font-weight:600;color:var(--soft);opacity:0;animation:up .8s .1s forwards}
+.badge b{color:var(--ink);font-weight:700}
+.hi{display:block;font-family:var(--hand);font-size:clamp(26px,2.6vw,34px);color:var(--mocha);margin-top:22px;transform:rotate(-2deg);opacity:0;animation:up .8s .2s forwards}
+.stage{position:relative;max-width:1060px;margin:6px auto 0}
+.name-row{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2.4vw,34px)}
+.name-row h1{display:contents}
+.w{font-family:var(--serif);font-weight:400;font-size:clamp(54px,10.5vw,156px);line-height:.95;letter-spacing:-.02em;display:inline-block;opacity:0;transform:translateY(30px);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards}
+.w.a{animation-delay:.3s}.w.b{animation-delay:.45s;font-style:italic;color:var(--mocha)}
 @keyframes up{to{opacity:1;transform:none}}
-.t-name{grid-column:span 8;grid-row:span 3;padding:clamp(26px,4vw,48px);display:flex;flex-direction:column;justify-content:space-between;background:var(--paper)}
-.t-name .hi{font-family:var(--hand);font-size:30px;color:var(--mocha);transform:rotate(-3deg);display:inline-block}
-.t-name h1{font-family:var(--serif);font-weight:400;font-size:clamp(58px,9vw,128px);line-height:.92;letter-spacing:-.02em;margin:10px 0 18px}
-.t-name h1 em{color:var(--mocha)}
-.t-name p{max-width:560px;color:var(--soft);font-size:clamp(16px,1.4vw,18.5px)}
-.t-name p b{color:var(--ink);font-weight:600}
+.portrait{width:clamp(120px,15vw,220px);aspect-ratio:3/4;flex:none;position:relative;opacity:0;transform:scale(.85);animation:pop 1s .35s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes pop{to{opacity:1;transform:none}}
+.win{position:absolute;inset:0;border-radius:999px 999px 22px 22px;overflow:hidden;background:linear-gradient(180deg,#F2DCD6 0%,#F7E3D2 55%,#F7EBCD 100%);border:6px solid #fff;box-shadow:0 30px 50px -28px rgba(107,79,63,.65)}
+.win svg{position:absolute;inset:0;width:100%;height:100%}
+.win .mono{position:absolute;left:0;right:0;top:12%;text-align:center;font-family:var(--serif);font-style:italic;font-size:clamp(44px,5vw,72px);color:#fff;text-shadow:0 6px 20px rgba(107,79,63,.35)}
+.sun{animation:rise 6s ease-in-out infinite alternate}
+@keyframes rise{to{transform:translateY(-6px)}}
+.fl{position:absolute;width:clamp(36px,4vw,54px);animation:spin 16s linear infinite}
+.fl.f1{right:-18px;bottom:16%}.fl.f2{left:-14px;top:12%;width:clamp(24px,2.6vw,34px);animation-direction:reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.stk{position:absolute;padding:8px 14px;border-radius:999px;font-size:13.5px;font-weight:700;color:var(--ink);box-shadow:0 12px 24px -16px rgba(58,46,42,.5);white-space:nowrap;opacity:0;animation:up .8s forwards,bob 5s ease-in-out infinite alternate}
+@keyframes bob{from{translate:0 0}to{translate:0 -8px}}
+.s1{background:var(--butter-l);left:2%;top:-12%;rotate:-8deg;animation-delay:.7s,0s}
+.s2{background:var(--sage-l);right:3%;top:-16%;rotate:6deg;animation-delay:.8s,-1s}
+.s3{background:var(--lilac-l);left:6%;bottom:-26%;rotate:5deg;animation-delay:.9s,-2s}
+.s4{background:var(--rose-l);right:5%;bottom:-24%;rotate:-6deg;animation-delay:1s,-3s}
+.hnote{position:absolute;font-family:var(--hand);font-size:clamp(20px,1.8vw,26px);color:var(--mocha);white-space:nowrap;opacity:0;animation:up .8s 1.1s forwards}
+.hnote svg{position:absolute;width:56px;height:40px}
+.n1{left:calc(50% + clamp(70px,8.5vw,125px));top:-10%;rotate:-4deg}
+.n1 svg{left:-52px;top:16px}
+.tagline{max-width:620px;margin:clamp(56px,6vw,76px) auto 0;color:var(--soft);font-size:clamp(16px,1.4vw,18.5px);opacity:0;animation:up .8s .9s forwards}
+.tagline b{color:var(--ink);font-weight:600}
+.hero .row{justify-content:center;opacity:0;animation:up .8s 1s forwards}
+.info{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:clamp(40px,5vw,60px) auto 0;max-width:980px;background:rgba(255,255,255,.65);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:24px;text-align:left;opacity:0;animation:up .8s 1.15s forwards}
+.info > div{padding:16px 20px;border-left:1px solid var(--line)}
+.info > div:first-child{border-left:none}
+.lbl{font-size:11.5px;font-weight:700;letter-spacing:.06em;color:var(--soft);display:flex;align-items:center;gap:7px;text-transform:uppercase}
+.val{font-family:var(--serif);font-size:clamp(20px,2vw,26px);line-height:1.15;margin-top:4px;white-space:nowrap}
+.val small{font-family:var(--hand);font-size:.8em;color:var(--mocha);margin-left:4px}
+.dot{width:8px;height:8px;border-radius:50%;background:#7FA36F;box-shadow:0 0 0 0 rgba(127,163,111,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(127,163,111,0)}100%{box-shadow:0 0 0 0 rgba(127,163,111,0)}}
 .row{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--ink);transition:all .25s;cursor:pointer;background:none;color:inherit;font-family:inherit}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:999px;font-weight:600;font-size:15px;border:1px solid var(--ink);transition:all .25s;cursor:pointer;background:rgba(255,255,255,.5);color:inherit;font-family:inherit}
 .btn.dark{background:var(--ink);color:var(--cream)}
 .btn.dark:hover{background:var(--mocha);border-color:var(--mocha)}
 .btn:hover{transform:translateY(-2px)}
-.doodle{position:absolute;right:28px;top:26px;width:86px;opacity:.9}
-
-.t-photo{grid-column:span 4;grid-row:span 3;background:var(--rose-l);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:30px}
-.arch{width:min(240px,80%);aspect-ratio:3/4;border-radius:999px 999px 24px 24px;background:linear-gradient(180deg,var(--rose),#C8968D);display:grid;place-items:center;position:relative;box-shadow:0 30px 50px -30px rgba(107,79,63,.6)}
-.arch b{font-family:var(--serif);font-weight:400;font-size:84px;color:var(--paper);font-style:italic}
-.arch .flower{position:absolute;width:62px;bottom:-18px;right:-22px;animation:spin 16s linear infinite}
-.arch .flower.f2{width:38px;top:18px;left:-16px;bottom:auto;right:auto;animation-direction:reverse}
-@keyframes spin{to{transform:rotate(360deg)}}
-.t-photo .cap{font-family:var(--hand);font-size:26px;color:var(--mocha);text-align:center}
-
-.t-status{grid-column:span 3;background:var(--sage-l)}
-.t-time{grid-column:span 3;background:var(--butter-l)}
-.t-stat{grid-column:span 3;background:var(--paper)}
-.t-stat2{grid-column:span 3;background:var(--lilac-l)}
-.lbl{font-size:12.5px;font-weight:600;letter-spacing:.04em;color:var(--soft);display:flex;align-items:center;gap:8px}
-.dot{width:9px;height:9px;border-radius:50%;background:#7FA36F;box-shadow:0 0 0 0 rgba(127,163,111,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(127,163,111,0)}100%{box-shadow:0 0 0 0 rgba(127,163,111,0)}}
-.big{font-family:var(--serif);font-size:clamp(40px,4.6vw,58px);line-height:1;margin-top:12px}
-.big{white-space:nowrap}
-.big small{font-family:var(--hand);font-size:.45em;color:var(--mocha);margin-left:6px}
-.t-status .big{white-space:normal}
-.t-status .big{font-size:clamp(26px,2.4vw,32px);line-height:1.15}
-.sub{color:var(--soft);font-size:14px;margin-top:6px}
+@media (max-width:760px){
+  .name-row{flex-direction:column;gap:10px}
+  .portrait{width:150px;margin:6px 0}
+  .stk{display:none}
+  .n1{display:none}
+  .tagline{margin-top:28px}
+  .info{grid-template-columns:1fr 1fr}
+  .info > div:nth-child(3){border-left:none}
+  .info > div:nth-child(n+3){border-top:1px solid var(--line)}
+}
 
 /* marquee */
 .ribbon{margin:56px 0 0;overflow:hidden;padding:18px 0;border-block:1px solid var(--line)}
@@ -194,10 +216,6 @@ section.wrap{padding-top:clamp(90px,11vw,140px)}
 
 /* responsive */
 @media (max-width:1000px){
-  .t-name{grid-column:span 12;grid-row:auto}
-  .t-photo{grid-column:span 12;grid-row:auto}
-  .arch{width:min(200px,60%)}
-  .t-status,.t-time,.t-stat,.t-stat2{grid-column:span 6}
   .about,.job-card{grid-template-columns:1fr}
   .notes{grid-template-columns:repeat(2,minmax(0,1fr))}
   .shelf,.pols{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -206,17 +224,14 @@ section.wrap{padding-top:clamp(90px,11vw,140px)}
 }
 @media (max-width:600px){
   .links a:not(.cta){display:none}
-  .t-status,.t-time,.t-stat,.t-stat2{grid-column:span 6;padding:20px}
-  .big{font-size:34px}.t-status .big{font-size:22px}
   .notes,.shelf,.pols{grid-template-columns:1fr}
   .pol:nth-child(n){transform:none}
-  .doodle{width:60px;right:18px;top:18px}
   .stamp{width:64px;height:76px;font-size:16px;top:16px;right:16px}
   .card-l{transform:none}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition:none!important}
-  .reveal,.tile{opacity:1;transform:none}
+  .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -235,49 +250,39 @@ section.wrap{padding-top:clamp(90px,11vw,140px)}
     </div>
   </header>
 
-  <!-- HERO BENTO -->
-  <div class="bento" id="top">
-    <div class="tile t-name" style="animation-delay:.05s">
-      <svg class="doodle" viewBox="0 0 100 100" aria-hidden="true"><g fill="none" stroke="#6B4F3F" stroke-width="2.2" stroke-linecap="round"><path d="M50 8v20M50 72v20M8 50h20M72 50h20M21 21l14 14M65 65l14 14M79 21L65 35M35 65L21 79"/></g><circle cx="50" cy="50" r="9" fill="#DDB1A9"/></svg>
-      <div>
-        <span class="hi">hi, I'm ~</span>
-        <h1>Priya <em>Malviya</em></h1>
-        <p>A web developer from <b>Indore, India</b>, building <b>WordPress</b> plugins, <b>Shopify</b> storefronts and pixel-true <b>Figma-to-web</b> sites for clients across Europe, Australia & India.</p>
+  <!-- HERO -->
+  <div class="hero" id="top">
+    <span class="badge"><span class="dot"></span> <b>Available</b> for freelance & full-time</span>
+    <span class="hi">hi there, I'm ~</span>
+    <div class="stage">
+      <span class="stk s1">✿ 50+ projects</span>
+      <span class="stk s2">WordPress · Shopify</span>
+      <span class="stk s3">Figma → web ✎</span>
+      <span class="stk s4">based in Indore ☼</span>
+      <span class="hnote n1"><svg viewBox="0 0 56 40" aria-hidden="true"><path d="M52 6 C30 4 14 14 8 32" fill="none" stroke="#6B4F3F" stroke-width="2" stroke-linecap="round"/><path d="M3 24 L8 33 L16 27" fill="none" stroke="#6B4F3F" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>that's me ♡</span>
+      <div class="name-row">
+        <h1><span class="w a">Priya</span>
+        <span class="portrait" aria-hidden="true">
+          <span class="win">
+            <svg viewBox="0 0 120 160" preserveAspectRatio="xMidYMax slice"><circle class="sun" cx="60" cy="98" r="26" fill="#FBF8F3" opacity=".9"/><path d="M0 120 Q30 100 60 114 T120 108 V160 H0Z" fill="#AEBEA3"/><path d="M0 134 Q40 118 76 132 T120 128 V160 H0Z" fill="#8FA585"/><path d="M0 148 Q34 138 70 148 T120 146 V160 H0Z" fill="#DDB1A9"/></svg>
+            <span class="mono">pm</span>
+          </span>
+          <svg class="fl f1" viewBox="0 0 100 100"><g fill="#F7EBCD"><circle cx="50" cy="22" r="18"/><circle cx="78" cy="50" r="18"/><circle cx="50" cy="78" r="18"/><circle cx="22" cy="50" r="18"/></g><circle cx="50" cy="50" r="13" fill="#6B4F3F"/></svg>
+          <svg class="fl f2" viewBox="0 0 100 100"><g fill="#E8E1EF"><circle cx="50" cy="22" r="18"/><circle cx="78" cy="50" r="18"/><circle cx="50" cy="78" r="18"/><circle cx="22" cy="50" r="18"/></g><circle cx="50" cy="50" r="13" fill="#C9BCD9"/></svg>
+        </span>
+        <span class="w b">Malviya</span></h1>
       </div>
-      <div class="row">
-        <a href="#projects" class="btn dark">See my work ↗</a>
-        <a href="#contact" class="btn">Get in touch</a>
-      </div>
     </div>
-
-    <div class="tile t-photo" style="animation-delay:.15s">
-      <div class="arch">
-        <b>PM</b>
-        <svg class="flower" viewBox="0 0 100 100" aria-hidden="true"><g fill="#F7EBCD"><circle cx="50" cy="22" r="18"/><circle cx="78" cy="50" r="18"/><circle cx="50" cy="78" r="18"/><circle cx="22" cy="50" r="18"/></g><circle cx="50" cy="50" r="13" fill="#6B4F3F"/></svg>
-        <svg class="flower f2" viewBox="0 0 100 100" aria-hidden="true"><g fill="#DFE6D7"><circle cx="50" cy="22" r="18"/><circle cx="78" cy="50" r="18"/><circle cx="50" cy="78" r="18"/><circle cx="22" cy="50" r="18"/></g><circle cx="50" cy="50" r="13" fill="#AEBEA3"/></svg>
-      </div>
-      <span class="cap">designer + developer</span>
+    <p class="tagline">A web developer & designer building <b>WordPress</b> plugins, <b>Shopify</b> storefronts and pixel-true <b>Figma-to-web</b> sites for clients across Europe, Australia & India.</p>
+    <div class="row">
+      <a href="#projects" class="btn dark">See my work ↗</a>
+      <a href="#contact" class="btn">Say hello ✿</a>
     </div>
-
-    <div class="tile t-status" style="animation-delay:.25s">
-      <span class="lbl"><span class="dot"></span> STATUS</span>
-      <div class="big">Open to new projects</div>
-      <div class="sub">Freelance & full-time</div>
-    </div>
-    <div class="tile t-time" style="animation-delay:.3s">
-      <span class="lbl">☼ INDORE, INDIA</span>
-      <div class="big" id="clock">--:--</div>
-      <div class="sub">IST · UTC+5:30</div>
-    </div>
-    <div class="tile t-stat" style="animation-delay:.35s">
-      <span class="lbl">PROJECTS</span>
-      <div class="big">50+<small>& counting</small></div>
-      <div class="sub">at Stack IT Labs</div>
-    </div>
-    <div class="tile t-stat2" style="animation-delay:.4s">
-      <span class="lbl">EXPERIENCE</span>
-      <div class="big">2 yrs<small>pro</small></div>
-      <div class="sub">EU · Australia · India clients</div>
+    <div class="info">
+      <div><span class="lbl"><span class="dot"></span> Status</span><div class="val">Open to work</div></div>
+      <div><span class="lbl">☼ Indore, India</span><div class="val" id="clock">--:--</div></div>
+      <div><span class="lbl">Projects</span><div class="val">50+<small>& counting</small></div></div>
+      <div><span class="lbl">Experience</span><div class="val">2 years<small>pro</small></div></div>
     </div>
   </div>
 </div>
